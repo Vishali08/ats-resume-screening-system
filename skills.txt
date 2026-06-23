@@ -1,0 +1,33 @@
+java
+spring boot
+sql
+rest api
+microservices
+docker
+kubernetes
+git
+agile
+jira
+python
+pandas
+numpy
+machine learning
+deep learning
+power bi
+tableau
+excel
+data analysis
+aws
+azure
+gcp
+react
+angular
+javascript
+typescript
+nodejs
+mongodb
+mysql
+postgresql
+oracle
+spark
+hadoop

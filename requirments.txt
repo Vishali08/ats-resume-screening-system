@@ -1,0 +1,13 @@
+numpy>=1.26.0
+faiss-cpu>=1.8.0
+pdfplumber>=0.11.0
+ollama>=0.4.0
+sentence-transformers>=3.0.0
+langchain-text-splitters>=0.3.0
+torch>=2.3.0
+transformers>=4.45.0
+huggingface-hub>=0.24.0
+scikit-learn>=1.5.0
+scipy>=1.13.0
+tqdm>=4.66.0
+pillow>=10.0.0
